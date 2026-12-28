@@ -1,3 +1,88 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="GATE PREMIUM — гараж эшиклари ва автоматик дарвозалар. ALUTECH, DOORHAN, HÖRMANN, ISODOOR.">
+  <title>GATE PREMIUM — Premium Garage Doors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090909;--panel:#111;--panel2:#171717;--gold:#c9a45c;--gold2:#f0d69a;--text:#f5f2eb;--muted:#aaa49a;--line:rgba(201,164,92,.23);--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,#7c5c27,var(--gold2),#7c5c27)}
+    header{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{font-size:22px;font-weight:800;letter-spacing:3px;white-space:nowrap}.logo span{color:var(--gold)}.navlinks{display:flex;gap:27px;color:#d4d0c8;font-size:13px}.navlinks a:hover{color:var(--gold2)}.navright{display:flex;align-items:center;gap:12px}.lang{display:flex;border:1px solid var(--line);border-radius:30px;padding:3px}.lang button{background:none;border:0;color:#aaa;padding:6px 9px;border-radius:20px;cursor:pointer;font-size:11px}.lang button.active{background:var(--gold);color:#111;font-weight:800}.menuBtn{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 11px;border-radius:8px}
+    .hero{min-height:650px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(5,5,5,.96) 0%,rgba(5,5,5,.78) 48%,rgba(5,5,5,.25) 100%),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--bg))}.heroContent{position:relative;z-index:1;max-width:690px;padding:90px 0}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:4px;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(42px,6.4vw,76px);line-height:1.06;letter-spacing:-2px;margin:22px 0}.hero h1 em{font-style:normal;color:var(--gold2)}.hero p{color:#d0cbc1;max-width:550px;font-size:16px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 23px;border-radius:4px;font-size:12px;font-weight:800;letter-spacing:.7px;transition:.2s}.btnGold{background:linear-gradient(135deg,var(--gold2),#b78d45);color:#111}.btnGold:hover{filter:brightness(1.12);transform:translateY(-2px)}.btnLine{border:1px solid var(--line);color:var(--text)}.btnLine:hover{border-color:var(--gold);color:var(--gold2)}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:-1px;position:relative;z-index:2}.stat{background:#0d0d0d;padding:22px 28px}.stat strong{display:block;color:var(--gold2);font-size:22px}.stat span{color:var(--muted);font-size:11px;letter-spacing:1px}
+    section{padding:92px 0}.sectionHead{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:38px}.kicker{color:var(--gold);font-size:10px;letter-spacing:3px;font-weight:800;text-transform:uppercase}.sectionHead h2{font-size:clamp(29px,4vw,44px);line-height:1.15;margin:10px 0 0;letter-spacing:-1px}.sectionHead p{max-width:430px;color:var(--muted);font-size:13px;margin:0}
+    .brands{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.brand{min-height:145px;background:linear-gradient(145deg,#171717,#0e0e0e);border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:.25s}.brand:hover{border-color:var(--gold);transform:translateY(-4px)}.brand b{font-size:23px;letter-spacing:1px}.brand small{color:var(--muted);font-size:10px;letter-spacing:2px}
+    .products{background:linear-gradient(180deg,#0c0c0c,#111 50%,#0c0c0c)}.productGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:#151515;border:1px solid rgba(255,255,255,.07);overflow:hidden}.productPic{height:215px;background-size:cover;background-position:center;position:relative}.productPic:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.55),transparent 70%)}.productBody{padding:23px}.productBody h3{font-size:17px;margin:0 0 8px}.productBody p{font-size:12px;color:var(--muted);min-height:40px;margin:0 0 17px}.more{font-size:11px;color:var(--gold2);font-weight:800;letter-spacing:1px}
+    .aboutGrid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.aboutPhoto{min-height:420px;background:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85') center/cover;position:relative}.aboutPhoto:before{content:"";position:absolute;inset:18px;border:1px solid rgba(240,214,154,.55)}.aboutText h2{font-size:clamp(30px,4vw,46px);line-height:1.15;margin:12px 0 20px}.aboutText p{color:var(--muted);font-size:13px}.features{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:27px}.feature{border-left:2px solid var(--gold);padding-left:13px}.feature b{display:block;font-size:12px}.feature span{font-size:11px;color:var(--muted)}
+    .contact{background:radial-gradient(ellipse at 80% 20%,rgba(201,164,92,.11),transparent 45%),#111;border-top:1px solid var(--line)}.contactGrid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.contact h2{font-size:clamp(32px,4vw,48px);line-height:1.1;margin:12px 0 18px}.contact p{color:var(--muted);font-size:13px}.phoneList{display:grid;gap:12px}.phone{display:flex;align-items:center;justify-content:space-between;padding:17px 18px;border:1px solid var(--line);background:rgba(0,0,0,.25);gap:15px}.phone strong{font-size:16px;letter-spacing:.5px}.phone span{font-size:10px;color:var(--gold2);letter-spacing:1px}.phone:hover{border-color:var(--gold)}
+    footer{border-top:1px solid rgba(255,255,255,.08);padding:25px 0;color:#777;font-size:10px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot b{color:var(--gold2);letter-spacing:2px}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:#0d0d0d;padding:22px 25px;flex-direction:column;gap:17px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menuBtn{display:block}.nav{height:72px}.hero{min-height:590px}.brands{grid-template-columns:repeat(2,1fr)}.productGrid{grid-template-columns:repeat(2,1fr)}.aboutGrid,.contactGrid{grid-template-columns:1fr;gap:30px}.aboutPhoto{min-height:330px}.sectionHead{align-items:start;flex-direction:column}}
+    @media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 28px))}.logo{font-size:18px;letter-spacing:2px}.hero{min-height:590px;background-position:58% center}.heroContent{padding:70px 0}.hero p{font-size:14px}.stats{grid-template-columns:1fr}.stat{padding:14px 20px}.stat strong{font-size:19px}section{padding:68px 0}.brands{gap:9px}.brand{min-height:115px}.brand b{font-size:18px}.productGrid{grid-template-columns:1fr}.productPic{height:220px}.features{gap:13px}.phone strong{font-size:14px}.navright{gap:7px}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="logo" href="#home">GATE <span>PREMIUM</span></a>
+  <nav class="navlinks" id="navlinks">
+    <a href="#brands" data-i18n="navBrands">Брендлар</a><a href="#products" data-i18n="navProducts">Маҳсулотлар</a><a href="#about" data-i18n="navAbout">Биз ҳақимизда</a><a href="#contact" data-i18n="navContact">Алоқа</a>
+  </nav>
+  <div class="navright"><div class="lang"><button class="active" data-lang="uz">UZ</button><button data-lang="ru">RU</button></div><button class="menuBtn" id="menuBtn" aria-label="Menu">☰</button></div>
+</div></header>
+<main>
+  <section class="hero" id="home"><div class="wrap"><div class="heroContent">
+    <div class="eyebrow" data-i18n="eyebrow">ПРЕМИУМ СИФАТ • ЗАМОНАВИЙ ЕЧИМЛАР</div>
+    <h1 data-i18n="heroTitle">Уйингиз учун<br><em>мукаммал</em> ҳимоя</h1>
+    <p data-i18n="heroText">Гараж эшиклари ва автоматик дарвозалар — замонавий дизайн, қулайлик ва ишончлилик бир жойда.</p>
+    <div class="actions"><a class="btn btnGold" href="#contact" data-i18n="heroBtn">МАСЛАҲАТ ОЛИШ</a><a class="btn btnLine" href="#products" data-i18n="heroBtn2">МАҲСУЛОТЛАРНИ КЎРИШ</a></div>
+  </div></div></section>
+  <div class="wrap"><div class="stats">
+    <div class="stat"><strong>4</strong><span data-i18n="stat1">ХАЛҚАРО БРЕНД</span></div>
+    <div class="stat"><strong>Premium</strong><span data-i18n="stat2">ЗАМОНАВИЙ ЕЧИМЛАР</span></div>
+    <div class="stat"><strong>24/7</strong><span data-i18n="stat3">МУРОЖААТ УЧУН АЛОҚА</span></div>
+  </div></div>
+  <section id="brands"><div class="wrap">
+    <div class="sectionHead"><div><div class="kicker" data-i18n="brandKicker">ҲАМКОР БРЕНДЛАР</div><h2 data-i18n="brandTitle">Жаҳон брендлари</h2></div><p data-i18n="brandText">Танловингиз учун етакчи ишлаб чиқарувчиларнинг ечимлари.</p></div>
+    <div class="brands"><div class="brand"><b>ALUTECH</b><small>GARAGE DOORS</small></div><div class="brand"><b>DOORHAN</b><small>GATE SYSTEMS</small></div><div class="brand"><b>HÖRMANN</b><small>GERMAN QUALITY</small></div><div class="brand"><b>ISODOOR</b><small>DOOR SOLUTIONS</small></div></div>
+  </div></section>
+  <section class="products" id="products"><div class="wrap">
+    <div class="sectionHead"><div><div class="kicker" data-i18n="prodKicker">МАҲСУЛОТЛАР</div><h2 data-i18n="prodTitle">Ҳар бир макон учун ечим</h2></div><p data-i18n="prodText">Қулайлик ва ташқи кўринишни уйғунлаштирган маҳсулот турлари.</p></div>
+    <div class="productGrid">
+      <article class="product"><div class="productPic" style="background-image:url('https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=80')"></div><div class="productBody"><h3 data-i18n="p1">Секцион гараж эшиклари</h3><p data-i18n="p1d">Хонадон ва гаражлар учун замонавий, ихчам ва қулай конструкция.</p><a class="more" href="#contact" data-i18n="details">БАТАФСИЛ →</a></div></article>
+      <article class="product"><div class="productPic" style="background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80')"></div><div class="productBody"><h3 data-i18n="p2">Автоматик дарвозалар</h3><p data-i18n="p2d">Кундалик фойдаланишда осон бошқарув ва замонавий кўриниш.</p><a class="more" href="#contact" data-i18n="details">БАТАФСИЛ →</a></div></article>
+      <article class="product"><div class="productPic" style="background-image:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80')"></div><div class="productBody"><h3 data-i18n="p3">Дарвоза автоматикаси</h3><p data-i18n="p3d">Дарвозангизни масофадан бошқариш учун автоматика ечимлари.</p><a class="more" href="#contact" data-i18n="details">БАТАФСИЛ →</a></div></article>
+    </div>
+  </div></section>
+  <section id="about"><div class="wrap aboutGrid"><div class="aboutPhoto"></div><div class="aboutText"><div class="kicker" data-i18n="aboutKicker">GATE PREMIUM</div><h2 data-i18n="aboutTitle">Сифат ва услубга эътибор</h2><p data-i18n="aboutText">Биз гараж эшиклари ва автоматик дарвозалар бўйича турли ечимларни тақдим этамиз. Лойиҳангизга мос маҳсулотни танлашда маслаҳат беришга тайёрмиз.</p><div class="features"><div class="feature"><b data-i18n="f1">Замонавий дизайн</b><span data-i18n="f1d">Архитектурага мос кўриниш</span></div><div class="feature"><b data-i18n="f2">Қулай бошқарув</b><span data-i18n="f2d">Автоматик тизимлар</span></div><div class="feature"><b data-i18n="f3">Брендлар танлови</b><span data-i18n="f3d">Турли ишлаб чиқарувчилар</span></div><div class="feature"><b data-i18n="f4">Шахсий ёндашув</b><span data-i18n="f4d">Эҳтиёжга мос маслаҳат</span></div></div></div></div></section>
+  <section class="contact" id="contact"><div class="wrap contactGrid"><div><div class="kicker" data-i18n="contactKicker">БОҒЛАНИШ</div><h2 data-i18n="contactTitle">Лойиҳангизни<br>бирга бошлаймиз</h2><p data-i18n="contactText">Маҳсулотлар, ўлчамлар ва ечимлар бўйича маълумот олиш учун қўнғироқ қилинг.</p></div><div class="phoneList">
+    <a class="phone" href="tel:+998910036226"><div><span data-i18n="call">ҚЎНҒИРОҚ ҚИЛИШ</span><br><strong>+998 91 003 62 26</strong></div><b>↗</b></a>
+    <a class="phone" href="tel:+998953929292"><div><span data-i18n="call">ҚЎНҒИРОҚ ҚИЛИШ</span><br><strong>+998 95 392 92 92</strong></div><b>↗</b></a>
+    <a class="phone" href="tel:+998883928282"><div><span data-i18n="call">ҚЎНҒИРОҚ ҚИЛИШ</span><br><strong>+998 88 392 82 82</strong></div><b>↗</b></a>
+  </div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b>GATE PREMIUM</b> <span data-i18n="footline">— гараж эшиклари ва автоматик дарвозалар</span></div><div>© <span id="year"></span> GATE PREMIUM</div></div></footer>
+<script>
+const translations={
+uz:{
+navBrands:"Брендлар",navProducts:"Маҳсулотлар",navAbout:"Биз ҳақимизда",navContact:"Алоқа",
+eyebrow:"ПРЕМИУМ СИФАТ • ЗАМОНАВИЙ ЕЧИМЛАР",heroTitle:"Уйингиз учун<br><em>мукаммал</em> ҳимоя",heroText:"Гараж эшиклари ва автоматик дарвозалар — замонавий дизайн, қулайлик ва ишончлилик бир жойда.",heroBtn:"МАСЛАҲАТ ОЛИШ",heroBtn2:"МАҲСУЛОТЛАРНИ КЎРИШ",
+stat1:"ХАЛҚАРО БРЕНД",stat2:"ЗАМОНАВИЙ ЕЧИМЛАР",stat3:"МУРОЖААТ УЧУН АЛОҚА",brandKicker:"ҲАМКОР БРЕНДЛАР",brandTitle:"Жаҳон брендлари",brandText:"Танловингиз учун етакчи ишлаб чиқарувчиларнинг ечимлари.",
+prodKicker:"МАҲСУЛОТЛАР",prodTitle:"Ҳар бир макон учун ечим",prodText:"Қулайлик ва ташқи кўринишни уйғунлаштирган маҳсулот турлари.",p1:"Секцион гараж эшиклари",p1d:"Хонадон ва гаражлар учун замонавий, ихчам ва қулай конструкция.",p2:"Автоматик дарвозалар",p2d:"Кундалик фойдаланишда осон бошқарув ва замонавий кўриниш.",p3:"Дарвоза автоматикаси",p3d:"Дарвозангизни масофадан бошқариш учун автоматика ечимлари.",details:"БАТАФСИЛ →",
+aboutKicker:"GATE PREMIUM",aboutTitle:"Сифат ва услубга эътибор",aboutText:"Биз гараж эшиклари ва автоматик дарвозалар бўйича турли ечимларни тақдим этамиз. Лойиҳангизга мос маҳсулотни танлашда маслаҳат беришга тайёрмиз.",f1:"Замонавий дизайн",f1d:"Архитектурага мос кўриниш",f2:"Қулай бошқарув",f2d:"Автоматик тизимлар",f3:"Брендлар танлови",f3d:"Турли ишлаб чиқарувчилар",f4:"Шахсий ёндашув",f4d:"Эҳтиёжга мос маслаҳат",
+contactKicker:"БОҒЛАНИШ",contactTitle:"Лойиҳангизни<br>бирга бошлаймиз",contactText:"Маҳсулотлар, ўлчамлар ва ечимлар бўйича маълумот олиш учун қўнғироқ қилинг.",call:"ҚЎНҒИРОҚ ҚИЛИШ",footline:"— гараж эшиклари ва автоматик дарвозалар"
+},
+ru:{
+navBrands:"Бренды",navProducts:"Продукция",navAbout:"О нас",navContact:"Контакты",
+eyebrow:"ПРЕМИАЛЬНОЕ КАЧЕСТВО • СОВРЕМЕННЫЕ РЕШЕНИЯ",heroTitle:"Надёжная защита<br><em>вашего дома</em>",heroText:"Гаражные ворота и автоматические системы — современный дизайн, комфорт и надёжность в одном решении.",heroBtn:"ПОЛУЧИТЬ КОНСУЛЬТАЦИЮ",heroBtn2:"СМОТРЕТЬ ПРОДУКЦИЮ",
+stat1:"МИРОВЫХ БРЕНДА",stat2:"СОВРЕМЕННЫЕ РЕШЕНИЯ",stat3:"СВЯЗЬ ДЛЯ ЗАЯВОК",brandKicker:"БРЕНДЫ",brandTitle:"Известные бренды",brandText:"Решения ведущих производителей для вашего выбора.",
 prodKicker:"ПРОДУКЦИЯ",prodTitle:"Решения для любого пространства",prodText:"Виды продукции, сочетающие удобство и современный внешний вид.",p1:"Секционные гаражные ворота",p1d:"Современная, компактная и удобная конструкция для дома и гаража.",p2:"Автоматические ворота",p2d:"Удобное управление каждый день и современный внешний вид.",p3:"Автоматика для ворот",p3d:"Системы автоматики для дистанционного управления воротами.",details:"ПОДРОБНЕЕ →",
 aboutKicker:"GATE PREMIUM",aboutTitle:"Внимание к качеству и стилю",aboutText:"Мы предлагаем различные решения в сфере гаражных ворот и автоматических систем. Готовы помочь подобрать продукцию под ваш проект.",f1:"Современный дизайн",f1d:"Внешний вид в стиле архитектуры",f2:"Удобное управление",f2d:"Автоматические системы",f3:"Выбор брендов",f3d:"Разные производители",f4:"Индивидуальный подход",f4d:"Консультация под ваши задачи",
 contactKicker:"КОНТАКТЫ",contactTitle:"Начнём ваш проект<br>вместе",contactText:"Позвоните, чтобы узнать о продукции, размерах и доступных решениях.",call:"ПОЗВОНИТЬ",footline:"— гаражные ворота и автоматические системы"
